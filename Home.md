@@ -1,5 +1,6 @@
 All **features** of polor library
 
+Version 1
 ```html
 import 'polor.pashm'
 
@@ -60,4 +61,70 @@ println $BgHiWhite + 'Pashmak' + $Reset
 # Other examples
 println $BgHiRed + $FgBlue + $Italic + 'Pashmak' + $Reset
 println $BgCyan + $BlinkSlow + 'Pashmak' + $Reset
+```
+
+Version 2
+```html
+import 'polor.pashm'
+
+use polor
+
+# Escape 
+# println $escape + 'PPashmak' # warning: if remove comment other option not work !
+
+# Base attributes or ba 
+println $ba->['Reset'] + 'Pashmak' + $ba->['Reset']
+println $ba->['Bold'] + 'Pashmak' + $ba->['Reset']
+println $ba->['Faint'] + 'Pashmak' + $ba->['Reset']
+println $ba->['Italic'] + 'Pashmak' + $ba->['Reset']
+println $ba->['Underline'] + 'Pashmak' + $ba->['Reset']
+println $ba->['BlinkSlow'] + 'Pashmak' + $ba->['Reset']
+println $ba->['BlinkRapid'] + 'Pashmak' + $ba->['Reset']
+println $ba->['ReverseVideo'] + 'Pashmak' + $ba->['Reset']
+println $ba->['Cancealed'] + 'Pashmak' + $ba->['Reset']
+println $ba->['CrossedOut'] + 'Pashmak' + $ba->['Reset']
+
+# Foreground text colors or ftc
+println $ftc->['FgBlack'] + 'Pashmak' + $ba->['Reset']
+println $ftc->['FgRed'] + 'Pashmak' + $ba->['Reset']
+println $ftc->['FgGreen'] + 'Pashmak' + $ba->['Reset']
+println $ftc->['FgYellow'] + 'Pashmak' + $ba->['Reset']
+println $ftc->['FgBlue'] + 'Pashmak' + $ba->['Reset']
+println $ftc->['FgMagenta'] + 'Pashmak' + $ba->['Reset']
+println $ftc->['FgCyan'] + 'Pashmak' + $ba->['Reset']
+println $ftc->['FgWhite'] + 'Pashmak' + $ba->['Reset']
+
+# Foreground Hi-Intensity text colors or fhitc
+println $fhitc->['FgHiBlack'] + 'Pashmak' + $ba->['Reset']
+println $fhitc->['FgHiRed'] + 'Pashmak' + $ba->['Reset']
+println $fhitc->['FgHiGreen'] + 'Pashmak' + $ba->['Reset']
+println $fhitc->['FgHiYellow'] + 'Pashmak' + $ba->['Reset']
+println $fhitc->['FgHiBlue'] + 'Pashmak' + $ba->['Reset']
+println $fhitc->['FgHiMagenta'] + 'Pashmak' + $ba->['Reset']
+println $fhitc->['FgHiCyan'] + 'Pashmak' + $ba->['Reset']
+println $fhitc->['FgHiWhite'] + 'Pashmak' + $ba->['Reset']
+
+# Background text colors or btc
+println $btc->['BgBlack'] + 'Pashmak' + $ba->['Reset']
+println $btc->['BgRed'] + 'Pashmak' + $ba->['Reset']
+println $btc->['BgGreen'] + 'Pashmak' + $ba->['Reset']
+println $btc->['BgYellow'] + 'Pashmak' + $ba->['Reset']
+println $btc->['BgBlue'] + 'Pashmak' + $ba->['Reset']
+println $btc->['BgMagenta'] + 'Pashmak' + $ba->['Reset']
+println $btc->['BgCyan'] + 'Pashmak' + $ba->['Reset']
+println $btc->['BgWhite'] + 'Pashmak' + $ba->['Reset']
+
+# Background Hi-Intensity text colors
+println $bhitc->['BgHiBlack'] + 'Pashmak' + $ba->['Reset']
+println $bhitc->['BgHiRed'] + 'Pashmak' + $ba->['Reset']
+println $bhitc->['BgHiGreen'] + 'Pashmak' + $ba->['Reset']
+println $bhitc->['BgHiYellow'] + 'Pashmak' + $ba->['Reset']
+println $bhitc->['BgHiBlue'] + 'Pashmak' + $ba->['Reset']
+println $bhitc->['BgHiMagenta'] + 'Pashmak' + $ba->['Reset']
+println $bhitc->['BgHiCyan'] + 'Pashmak' + $ba->['Reset']
+println $bhitc->['BgHiWhite'] + 'Pashmak' + $ba->['Reset']
+
+# Other examples
+println $bhitc->['BgHiRed'] + $ftc->['FgBlue'] + $ba->['Italic'] + 'Pashmak' + $ba->['Reset']
+println $btc->['BgCyan'] + $ba->['BlinkSlow'] + 'Pashmak' + $ba->['Reset']
 ```
